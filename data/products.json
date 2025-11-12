@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Floor-Length Suit",
+    "price": 4999,
+    "stock": 12,
+    "category": "Evening Wear",
+    "description": "A flowing golden gown crafted for modern royalty.",
+    "image_url": "https://ocyrzltnsbubtxlnadbq.supabase.co/storage/v1/object/public/ze/1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Cotton Printed Suit",
+    "price": 1999,
+    "stock": 8,
+    "category": "Ethnic Luxe",
+    "description": "Handwoven bronze silk saree that blends tradition and modern allure.",
+    "image_url": "https://ocyrzltnsbubtxlnadbq.supabase.co/storage/v1/object/public/ze/2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Kaftan",
+    "price": 1599,
+    "stock": 15,
+    "category": "Evening Wear",
+    "description": "A sculpted silhouette with vine undertones and golden shimmer.",
+    "image_url": "https://ocyrzltnsbubtxlnadbq.supabase.co/storage/v1/object/public/ze/3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Shalwar Kameez",
+    "price": 999,
+    "stock": 10,
+    "category": "Outerwear",
+    "description": "Ivory trench with bronze edging and couture tailoring.",
+    "image_url": "https://ocyrzltnsbubtxlnadbq.supabase.co/storage/v1/object/public/ze/4.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Anarkali Suit",
+    "price": 7499,
+    "stock": 20,
+    "category": "Outerwear",
+    "description": "Dramatic cape in gold and vine for a regal finish.",
+    "image_url": "https://ocyrzltnsbubtxlnadbq.supabase.co/storage/v1/object/public/ze/ana.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Sharara Suit",
+    "price": 5599,
+    "stock": 18,
+    "category": "Ready-To-Wear",
+    "description": "Sheer lace blouse with subtle bronze embroidery.",
+    "image_url": "https://ocyrzltnsbubtxlnadbq.supabase.co/storage/v1/object/public/ze/sharara.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Gharara Suit",
+    "price": 6799,
+    "stock": 14,
+    "category": "Ready-To-Wear",
+    "description": "Plush velvet skirt in deep vine with golden gleam.",
+    "image_url": "https://ocyrzltnsbubtxlnadbq.supabase.co/storage/v1/object/public/ze/gha.png"
+  },
+  {
+    "id": 8,
+    "name": "Palazzo Suit",
+    "price": 799,
+    "stock": 9,
+    "category": "Tailoring",
+    "description": "Architectural blazer with bronze buttons and ivory lining.",
+    "image_url": "https://ocyrzltnsbubtxlnadbq.supabase.co/storage/v1/object/public/ze/legs.jpg"
+  }
+]
